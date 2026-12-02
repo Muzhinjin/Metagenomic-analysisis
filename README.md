@@ -61,7 +61,7 @@ ern jobs submit \
     --o-representative-sequences rep-seqs.qza \
     --o-denoising-stats denoising-stats.qza"
 # Taxonomy
-    ern jobs submit --name=lebo16Staxonomy --threads=16 --memory=64gb --hours=24 --input=rep-seqs.qza --module='qiime/4.0_bca2b43 distribution=amplicon' --command="qiime feature-classifier classify-sklearn --i-classifier SILVA138.2_SSURef_NR99_bacteria_classifier.qza --i-reads rep-seqs.qza --p-n-jobs 16 --o-classification taxonomy.qza"
+    ern jobs submit --name=madhorobha16Staxonomy --threads=16 --memory=64gb --hours=24 --input=rep-seqs.qza --module='qiime/4.0_bca2b43 distribution=amplicon' --command="qiime feature-classifier classify-sklearn --i-classifier SILVA138.2_SSURef_NR99_bacteria_classifier.qza --i-reads rep-seqs.qza --p-n-jobs 16 --o-classification taxonomy.qza"
 
     # Tree
 
@@ -78,7 +78,7 @@ ern jobs submit   --name=lebopotto16Sdmux   --threads=16   --memory=128gb   --ho
 ern jobs submit --name=nduduzofeaturetable --threads=16 --memory=128gb  --hours=100 --input="table.qza" --input=metadata.tsv --module='qiime/4.0_bca2b43 distribution=amplicon'  --command="qiime feature-table summarize --i-table table.qza --m-sample-metadata-file metadata.tsv --o-visualization table.qzv"
 
 ern jobs submit --name=nduduzofeaturetable --threads=16 --memory=128gb  --hours=100 --input="table.qza" --input=metadata.tsv --module='qiime/4.0_bca2b43 distribution=amplicon'  --command="qiime feature-table summarize --i-table table.qza --m-sample-metadata-file metadata.tsv --o-visualization table.qzv"
-
+ern jobs submit --name=madhorobhafeaturetable --threads=16 --memory=128gb  --hours=100 --input="table.qza" --input=madhrobhametadata.tsv --module='qiime/4.0_bca2b43 distribution=amplicon'  --command="qiime feature-table summarize --i-table table.qza --m-sample-metadata-file metadata.tsv --o-visualization table.qzv
 #In linux (Command line)
 
 #Check the quality of sequenves
